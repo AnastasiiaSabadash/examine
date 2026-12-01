@@ -1,5 +1,5 @@
 import unittest
-from app import app, calc_nth_term
+from examine.app import app, calc_nth_term
 
 
 class TestProgression(unittest.TestCase):
