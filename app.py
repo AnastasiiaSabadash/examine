@@ -11,7 +11,7 @@ def calc_nth_term(n: int) -> int:
 
 @app.route("/")
 def index():
-    n = int(request.args.get("n", 1))
+    n = int(request.args.get("n", 1)) #cfjj
     result = calc_nth_term(n)
     return f"n={n}, a_n={result}"
 
